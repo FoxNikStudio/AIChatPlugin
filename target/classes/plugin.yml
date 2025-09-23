@@ -1,0 +1,8 @@
+name: AIChatPlugin
+version: 1.0.0
+main: com.yourplugin.aIChatPlugin.AIChatPlugin
+api-version: 1.21
+commands:
+  ai:
+    description: Задайте вопрос ИИ
+    usage: /ai <ваш вопрос>

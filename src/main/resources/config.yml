@@ -1,0 +1,16 @@
+# Настройки API
+api:
+  url: "https://api.openai.com/v1/completions"
+  key: "your-openai-api-key-here"
+  model: "text-davinci-003"
+  max_tokens: 150
+  temperature: 0.7
+
+# Настройки кулдауна
+cooldown:
+  seconds: 30
+
+# Сообщения
+messages:
+  no-permission: "У вас нет прав на использование этой команды"
+  cooldown: "Подождите %seconds% секунд перед следующим запросом"
